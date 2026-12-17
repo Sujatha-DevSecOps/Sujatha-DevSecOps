@@ -4,7 +4,7 @@
 <!-- ================================= -->
 
 <p align="center">
-  <img src="banner.png"
+  <img src="git banner.png"
        alt="Sujatha Tirumalasetty - AWS DevOps Engineer"
        width="100%"/>
 </p>
